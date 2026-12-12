@@ -1,0 +1,10 @@
+{
+  "name": "Arabic Pet Adventure",
+  "short_name": "Arabic Pet",
+  "description": "Belajar Bahasa Arab bersama MIMO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7ff",
+  "theme_color": "#6558dc",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
